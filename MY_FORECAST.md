@@ -1,1 +1,1 @@
-
+What I expected for 2036 in Den,ark regarding religion. Belief in God and belonging to a denomination would rise, and practice would stay at about the same level. My reasoning was that people turn to religion in response to crises and that migration adds more religious residents. I knew that Danes are not very devout today, by both belief and belonging, but I thought this trend could turn. Even if millennials, Generation Z and Generation Alpha show little religious inclination in Denmark now, a global trend might pick them up later.
