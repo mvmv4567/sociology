@@ -1,0 +1,145 @@
+topic,item,value,note
+adult_cohort_share_2036_pct,<=1939,0.23084017182472671,"UN WPP 2024 medium variant, ages 18+"
+adult_cohort_share_2036_pct,1940-49,3.5736526733608174,"UN WPP 2024 medium variant, ages 18+"
+adult_cohort_share_2036_pct,1950-59,9.20050524836389,"UN WPP 2024 medium variant, ages 18+"
+adult_cohort_share_2036_pct,1960-69,13.91569040585597,"UN WPP 2024 medium variant, ages 18+"
+adult_cohort_share_2036_pct,1970-79,14.694659592571474,"UN WPP 2024 medium variant, ages 18+"
+adult_cohort_share_2036_pct,1980-89,14.01405614152229,"UN WPP 2024 medium variant, ages 18+"
+adult_cohort_share_2036_pct,1990-99,15.93411821576049,"UN WPP 2024 medium variant, ages 18+"
+adult_cohort_share_2036_pct,2000+,28.436477550740342,"UN WPP 2024 medium variant, ages 18+"
+denmark_2017_respondents_by_mode,1,1696.0,"mode 1 = face to face, 3 = web, 4 = postal (variable mode)"
+denmark_2017_respondents_by_mode,3,1255.0,"mode 1 = face to face, 3 = web, 4 = postal (variable mode)"
+denmark_2017_respondents_by_mode,4,411.0,"mode 1 = face to face, 3 = web, 4 = postal (variable mode)"
+share_2017_by_mode_pct_believing_god,all,50.81545401756742,n=3315
+share_2017_by_mode_pct_belonging,all,81.54167011739275,n=3361
+share_2017_by_mode_pct_practice_monthly,all,6.49908382693363,n=3352
+share_2017_by_mode_pct_believing_god,face_to_face,48.58821074360865,n=1672
+share_2017_by_mode_pct_belonging,face_to_face,82.91458425804394,n=1696
+share_2017_by_mode_pct_practice_monthly,face_to_face,7.57963152985151,n=1695
+share_2017_by_mode_pct_believing_god,web,50.41103083350373,n=1240
+share_2017_by_mode_pct_belonging,web,78.71928764987716,n=1255
+share_2017_by_mode_pct_practice_monthly,web,3.981956725417659,n=1254
+share_2017_by_mode_pct_believing_god,postal,62.668668209150894,n=403
+share_2017_by_mode_pct_belonging,postal,84.72613177496694,n=410
+share_2017_by_mode_pct_practice_monthly,postal,10.05912514429097,n=403
+share_2017_by_cohort_pct_believing_god,<=1939,71.31740404827102,n=214
+share_2017_by_cohort_pct_believing_god,1940-49,65.72037466794185,n=521
+share_2017_by_cohort_pct_believing_god,1950-59,62.65043385631353,n=622
+share_2017_by_cohort_pct_believing_god,1960-69,60.045691190207705,n=627
+share_2017_by_cohort_pct_believing_god,1970-79,54.76585648715729,n=541
+share_2017_by_cohort_pct_believing_god,1980-89,40.79141236096166,n=369
+share_2017_by_cohort_pct_believing_god,1990-99,35.531180713405135,n=417
+share_2017_by_cohort_pct_belonging,<=1939,93.34883452983391,n=224
+share_2017_by_cohort_pct_belonging,1940-49,88.73505017800424,n=533
+share_2017_by_cohort_pct_belonging,1950-59,87.51415851778064,n=630
+share_2017_by_cohort_pct_belonging,1960-69,82.97409852920707,n=635
+share_2017_by_cohort_pct_belonging,1970-79,80.37777460762521,n=547
+share_2017_by_cohort_pct_belonging,1980-89,77.07524511551033,n=369
+share_2017_by_cohort_pct_belonging,1990-99,78.35715294280625,n=420
+share_2017_by_cohort_pct_practice_monthly,<=1939,22.312346178873373,n=222
+share_2017_by_cohort_pct_practice_monthly,1940-49,13.640844150577566,n=530
+share_2017_by_cohort_pct_practice_monthly,1950-59,6.598757728065187,n=628
+share_2017_by_cohort_pct_practice_monthly,1960-69,5.56801085399726,n=633
+share_2017_by_cohort_pct_practice_monthly,1970-79,6.750788369031858,n=547
+share_2017_by_cohort_pct_practice_monthly,1980-89,3.7504230362127786,n=369
+share_2017_by_cohort_pct_practice_monthly,1990-99,6.106990137891739,n=419
+share_2008_pct,believing_god,62.93458792932679,all respondents
+share_2008_pct,belonging,87.55908817741495,all respondents
+share_2008_pct,practice_monthly,9.585608143191102,all respondents
+replacement_only_2017_structure_pct,believing_god,50.84649827114301,"2017 cohort levels x 2017 cohort structure (check, close to the 2017 value)"
+replacement_only_2036_structure_pct,believing_god,46.16276026580704,2017 cohort levels x 2036 cohort structure; 2000+ takes the 1990-99 level
+replacement_only_2017_structure_pct,believing_importance,21.757701232161487,"2017 cohort levels x 2017 cohort structure (check, close to the 2017 value)"
+replacement_only_2036_structure_pct,believing_importance,19.348680632532687,2017 cohort levels x 2036 cohort structure; 2000+ takes the 1990-99 level
+replacement_only_2017_structure_pct,believing_religious_person,54.36490860670418,"2017 cohort levels x 2017 cohort structure (check, close to the 2017 value)"
+replacement_only_2036_structure_pct,believing_religious_person,48.53870760210402,2017 cohort levels x 2036 cohort structure; 2000+ takes the 1990-99 level
+replacement_only_2017_structure_pct,belonging,81.53684247210144,"2017 cohort levels x 2017 cohort structure (check, close to the 2017 value)"
+replacement_only_2036_structure_pct,belonging,80.3648765935534,2017 cohort levels x 2036 cohort structure; 2000+ takes the 1990-99 level
+replacement_only_2017_structure_pct,practice_monthly,6.494681035108922,"2017 cohort levels x 2017 cohort structure (check, close to the 2017 value)"
+replacement_only_2036_structure_pct,practice_monthly,6.148228121285306,2017 cohort levels x 2036 cohort structure; 2000+ takes the 1990-99 level
+replacement_only_2017_structure_pct,practice_weekly,2.5434759476407804,"2017 cohort levels x 2017 cohort structure (check, close to the 2017 value)"
+replacement_only_2036_structure_pct,practice_weekly,2.9087827890227547,2017 cohort levels x 2036 cohort structure; 2000+ takes the 1990-99 level
+register_check,register share 2017 (pct),75.9,"Statistics Denmark, Nyt 22780"
+register_check,register share 2026 (pct),70.0,Folkekirken.dk
+register_check,register change per year 2017-2026 (pp),-0.6555555555555562,
+register_check,register extrapolated to 2036 (pct),63.444444444444436,"linear, Church of Denmark only"
+register_check,EVS 2017 Protestant share of adults (pct),78.09000323429473,F025 = 2
+register_check,EVS minus register in 2017 (pp),2.1900032342947213,different populations
+register_check,EVS 2017 non-Protestant denominations (pct),3.4516668830980373,F025 > 0 and not 2
+register_check,"comparable any-denomination 2036, low (pct)",66.89611132754247,register extrapolation plus other denominations
+register_check,"comparable any-denomination 2036, high (pct)",69.08611456183719,also adds the 2017 EVS gap to the register
+register_check,model belonging change per year 2017-2036 (pp),-0.33057637082517255,headline central minus 2017
+weight_S017_min,1,0.5250541908430372,Denmark respondents
+weight_S017_max,1,1.660171346284662,Denmark respondents
+weight_S017_min,2,1.0,Denmark respondents
+weight_S017_max,2,1.0,Denmark respondents
+weight_S017_min,3,1.0,Denmark respondents
+weight_S017_max,3,1.0,Denmark respondents
+weight_S017_min,4,0.7112191386677064,Denmark respondents
+weight_S017_max,4,1.633575430863845,Denmark respondents
+weight_S017_min,5,0.068800398961331,Denmark respondents
+weight_S017_max,5,5.0764982038189626,Denmark respondents
+share_2017_weight_sensitivity_pct_believing_god,weighted S017,50.81545401756742,
+share_2017_weight_sensitivity_pct_believing_god,weights capped at 3,50.97994435427571,
+share_2017_weight_sensitivity_pct_believing_god,unweighted,55.23378582202112,
+share_2017_weight_sensitivity_pct_belonging,weighted S017,81.54167011739275,
+share_2017_weight_sensitivity_pct_belonging,weights capped at 3,81.57544050203731,
+share_2017_weight_sensitivity_pct_belonging,unweighted,83.18952692650997,
+share_2017_weight_sensitivity_pct_practice_monthly,weighted S017,6.49908382693363,
+share_2017_weight_sensitivity_pct_practice_monthly,weights capped at 3,6.569207446537149,
+share_2017_weight_sensitivity_pct_practice_monthly,unweighted,9.427207637231504,
+share_2017_respondents_with_weight_above_3,Denmark 2017,4.759071980963712,percent of respondents
+practice_monthly_highest_cell_pct,"cohorts born 1960-99, waves 1990-2017, n>=30",6.750788369031858,highest monthly attendance in any such cohort-wave cell
+post2000_assumption_max_difference_pp,believing_god,0.4275313440027795,largest gap between the two assumptions over scenarios and variants
+post2000_assumption_max_difference_pp,believing_importance,0.19176324513558163,largest gap between the two assumptions over scenarios and variants
+post2000_assumption_max_difference_pp,believing_religious_person,0.5755556759836411,largest gap between the two assumptions over scenarios and variants
+post2000_assumption_max_difference_pp,belonging,0.2128190768830085,largest gap between the two assumptions over scenarios and variants
+post2000_assumption_max_difference_pp,practice_monthly,0.05375644499443083,largest gap between the two assumptions over scenarios and variants
+post2000_assumption_max_difference_pp,practice_weekly,0.1182303770351327,largest gap between the two assumptions over scenarios and variants
+backcast_bias_pp_vs_all2017,believing_god,8.57822788670049,mean error of the headline scenarios over the 2008 and 2017 back-casts
+error_adjusted_central_pct_vs_all2017,believing_god,37.97334109426187,headline central minus back-cast bias
+widened_range_lo_pct_vs_all2017,believing_god,28.60229273460665,widest range lowered by the bias if it overpredicts
+widened_range_hi_pct_vs_all2017,believing_god,55.68513883833509,widest range raised by the bias if it underpredicts
+backcast_bias_pp_vs_face_to_face2017,believing_god,9.69125778175812,mean error of the headline scenarios over the 2008 and 2017 back-casts
+error_adjusted_central_pct_vs_face_to_face2017,believing_god,36.86031119920424,headline central minus back-cast bias
+widened_range_lo_pct_vs_face_to_face2017,believing_god,27.48926283954902,widest range lowered by the bias if it overpredicts
+widened_range_hi_pct_vs_face_to_face2017,believing_god,55.68513883833509,widest range raised by the bias if it underpredicts
+backcast_bias_pp_vs_all2017,believing_importance,-0.28010741821967167,mean error of the headline scenarios over the 2008 and 2017 back-casts
+error_adjusted_central_pct_vs_all2017,believing_importance,23.561180615707045,headline central minus back-cast bias
+widened_range_lo_pct_vs_all2017,believing_importance,17.697007003003126,widest range lowered by the bias if it overpredicts
+widened_range_hi_pct_vs_all2017,believing_importance,29.42886357028709,widest range raised by the bias if it underpredicts
+backcast_bias_pp_vs_face_to_face2017,believing_importance,0.13461475045595944,mean error of the headline scenarios over the 2008 and 2017 back-casts
+error_adjusted_central_pct_vs_face_to_face2017,believing_importance,23.146458447031414,headline central minus back-cast bias
+widened_range_lo_pct_vs_face_to_face2017,believing_importance,17.562392252547166,widest range lowered by the bias if it overpredicts
+widened_range_hi_pct_vs_face_to_face2017,believing_importance,29.148756152067417,widest range raised by the bias if it underpredicts
+backcast_bias_pp_vs_all2017,believing_religious_person,10.67648027094566,mean error of the headline scenarios over the 2008 and 2017 back-casts
+error_adjusted_central_pct_vs_all2017,believing_religious_person,45.847649201629444,headline central minus back-cast bias
+widened_range_lo_pct_vs_all2017,believing_religious_person,38.324965499843515,widest range lowered by the bias if it overpredicts
+widened_range_hi_pct_vs_all2017,believing_religious_person,60.89248502187971,widest range raised by the bias if it underpredicts
+backcast_bias_pp_vs_face_to_face2017,believing_religious_person,11.268598780124467,mean error of the headline scenarios over the 2008 and 2017 back-casts
+error_adjusted_central_pct_vs_face_to_face2017,believing_religious_person,45.255530692450634,headline central minus back-cast bias
+widened_range_lo_pct_vs_face_to_face2017,believing_religious_person,37.73284699066471,widest range lowered by the bias if it overpredicts
+widened_range_hi_pct_vs_face_to_face2017,believing_religious_person,60.89248502187971,widest range raised by the bias if it underpredicts
+backcast_bias_pp_vs_all2017,belonging,0.5380855953241226,mean error of the headline scenarios over the 2008 and 2017 back-casts
+error_adjusted_central_pct_vs_all2017,belonging,74.72263347639036,headline central minus back-cast bias
+widened_range_lo_pct_vs_all2017,belonging,64.59015824915619,widest range lowered by the bias if it overpredicts
+widened_range_hi_pct_vs_all2017,belonging,82.19418219411976,widest range raised by the bias if it underpredicts
+backcast_bias_pp_vs_face_to_face2017,belonging,-0.14837660507298622,mean error of the headline scenarios over the 2008 and 2017 back-casts
+error_adjusted_central_pct_vs_face_to_face2017,belonging,75.40909567678746,headline central minus back-cast bias
+widened_range_lo_pct_vs_face_to_face2017,belonging,65.12824384448031,widest range lowered by the bias if it overpredicts
+widened_range_hi_pct_vs_face_to_face2017,belonging,82.34255879919274,widest range raised by the bias if it underpredicts
+backcast_bias_pp_vs_all2017,practice_monthly,1.725064674363913,mean error of the headline scenarios over the 2008 and 2017 back-casts
+error_adjusted_central_pct_vs_all2017,practice_monthly,6.061171589200135,headline central minus back-cast bias
+widened_range_lo_pct_vs_all2017,practice_monthly,2.3494677328715348,widest range lowered by the bias if it overpredicts
+widened_range_hi_pct_vs_all2017,practice_monthly,12.353935787089366,widest range raised by the bias if it underpredicts
+backcast_bias_pp_vs_face_to_face2017,practice_monthly,1.1789254349008287,mean error of the headline scenarios over the 2008 and 2017 back-casts
+error_adjusted_central_pct_vs_face_to_face2017,practice_monthly,6.607310828663219,headline central minus back-cast bias
+widened_range_lo_pct_vs_face_to_face2017,practice_monthly,2.895606972334619,widest range lowered by the bias if it overpredicts
+widened_range_hi_pct_vs_face_to_face2017,practice_monthly,12.353935787089366,widest range raised by the bias if it underpredicts
+backcast_bias_pp_vs_all2017,practice_weekly,-0.2861070496186016,mean error of the headline scenarios over the 2008 and 2017 back-casts
+error_adjusted_central_pct_vs_all2017,practice_weekly,3.4277430354821115,headline central minus back-cast bias
+widened_range_lo_pct_vs_all2017,practice_weekly,1.3883666236005592,widest range lowered by the bias if it overpredicts
+widened_range_hi_pct_vs_all2017,practice_weekly,7.145151668291665,widest range raised by the bias if it underpredicts
+backcast_bias_pp_vs_face_to_face2017,practice_weekly,-0.393386506212965,mean error of the headline scenarios over the 2008 and 2017 back-casts
+error_adjusted_central_pct_vs_face_to_face2017,practice_weekly,3.535022492076475,headline central minus back-cast bias
+widened_range_lo_pct_vs_face_to_face2017,practice_weekly,1.3883666236005592,widest range lowered by the bias if it overpredicts
+widened_range_hi_pct_vs_face_to_face2017,practice_weekly,7.252431124886028,widest range raised by the bias if it underpredicts

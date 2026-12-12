@@ -1,0 +1,11 @@
+# EVS microdata and syntax from GESIS must not be committed (terms of use)
+*.dta
+*.sav
+
+# Python and editors
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+.DS_Store
